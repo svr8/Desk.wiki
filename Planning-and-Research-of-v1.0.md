@@ -39,11 +39,6 @@ CHOSEN OPTIONS | Source-Code Editor | GUI | Backend
 The Chosen One | Used Ace-Editor. Here, I made a mistake.  I should have chosen Monaco Editor. It has quite a lot pre-built in features, like (Goto Line which Ace-Editor didn’t have at the time I built). Codemirror was difficult to modify, couldn't follow up with its documentation, so, I had to rule it out. | Used Electron Framework. Initially, I built using JavaFX. However, it seemed there are infinite exceptions and interfaces! Electron made it easy to use NodeJS and allowed me to use web technologies. | Used NodeJS as it already has the required built-in functions.
 Why am I The Chosen One ? | Use open Source: No point in rewriting the source code editor. Instead, integrate it into your own ‘Components’. | HTML is easy?;-; | This depends on your project. I plan to add some more features to the file manager. Tinkering would only make the code difficult to edit.
 
-## Wireframing
-Draw multiple layouts, even if you think that layout won’t work, look at others similar projects. I felt that my first layout was the best one, however, it was the worst :( . 
-Besides, while drawing, think about how you’re going to implement it through code. This helps immensely in the coding phase.
-For example: I’m building a File Manager inside Side-Menu. There are multiple Tabs, static tabs(title), expandable(folder), movable(files and folders). All of them have one thing in common: Text inside a rectangle, with an optional button on their left, and do something on being clicked. Their onClick behaviour is what is different for every tab. Creating a Class looks like an option. Takes some time to decide the attributes and methods.
-
 ## Learn the languages
 * Electron Tutorial: [David Cameroon | Youtube](https://www.youtube.com/watch?v=Y8c9b8nZxp8&list=PLkOqyUCsoGE2KwOmt698IxAerJbLLws1a)
 * HTML, CSS, JS Tutorial: [W3Schools](https://www.w3schools.com/)
